@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Target Tap</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Target Tap</h1>
+      <p class="subtitle">Hit the moving target before time runs out.</p>
+
+      <section class="stats" aria-label="Game stats">
+        <div class="stat">
+          <span class="label">Time</span>
+          <span id="time">20s</span>
+        </div>
+        <div class="stat">
+          <span class="label">Score</span>
+          <span id="score">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">High Score</span>
+          <span id="high-score">0</span>
+        </div>
+      </section>
+
+      <section class="controls">
+        <button id="start-btn" type="button">Start Game</button>
+      </section>
+
+      <section
+        id="game-area"
+        class="game-area"
+        aria-label="Game area where target appears"
+      >
+        <button
+          id="target"
+          class="target hidden"
+          type="button"
+          aria-label="Moving target"
+        ></button>
+      </section>
+
+      <p id="message" class="message">Press "Start Game" to play.</p>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
